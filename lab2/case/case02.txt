@@ -1,0 +1,15 @@
+const x=1;
+var a,b;
+procedure p;
+begin
+  read(a);
+  if odd a then write(a)
+end;
+begin
+  call p;
+  while a<=x do
+  begin
+    a:=a+1;
+    if a#b then write(a,b)
+  end
+end.

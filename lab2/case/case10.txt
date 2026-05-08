@@ -1,0 +1,5 @@
+var a,b;
+begin
+  a: b;
+  write(a)
+end.

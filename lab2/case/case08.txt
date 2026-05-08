@@ -1,0 +1,14 @@
+const n=3;
+var x;
+procedure inc;
+begin
+  x:=x+1
+end;
+begin
+  x:=0;
+  while x<n do
+  begin
+    call inc;
+    write(x)
+  end
+end.

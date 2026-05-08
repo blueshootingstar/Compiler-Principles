@@ -1,0 +1,7 @@
+CONST Num=100;
+VAR A1,b2;
+BEGIN
+  Read(a1);
+  B2:=A1+NUM;
+  Write(a1,B2)
+END.

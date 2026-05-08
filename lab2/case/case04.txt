@@ -1,0 +1,5 @@
+var a,b,c;
+begin
+  read(a,b,c);
+  write((a+b)*(c-(a+b)),a,(b+c))
+end.

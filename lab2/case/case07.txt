@@ -1,0 +1,6 @@
+const zero=0,max=123456789,lead=00012;
+var x;
+begin
+  x:=zero+max+lead;
+  write(x,0,000,42)
+end.

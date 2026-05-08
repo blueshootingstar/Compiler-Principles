@@ -1,0 +1,8 @@
+const begin1=10,if2=20;
+var x,y1,z99,readx,procedure2;
+begin
+  x:=begin1+if2;
+  y1:=readx+procedure2;
+  z99:=x+y1;
+  write(x,y1,z99)
+end.
